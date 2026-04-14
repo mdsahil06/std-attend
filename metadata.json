@@ -1,0 +1,6 @@
+{
+  "name": "Student Attendance",
+  "description": "A comprehensive student attendance management system with admin login, student records, attendance tracking, and reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
